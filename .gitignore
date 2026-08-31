@@ -1,0 +1,7 @@
+.env
+venv/
+.linux_venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+Trade_Titans_Project_Plan_and_Execution.pdf
